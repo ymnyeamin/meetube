@@ -37,6 +37,10 @@ final class BrowseTopBar {
                 com.newtube.mobile.ui.meetune.MeeTune.open(activity);
             }
         });
+        activity.findViewById(R.id.mobile_tv_button).setOnClickListener(v -> {
+            com.newtube.mobile.ui.common.Motion.nudge(v);
+            com.newtube.mobile.ui.meetune.MeeTune.openYmnTv(activity);
+        });
         // YmnTube(greeting): held, on a tab or a sub-screen, it greets with three shortcuts.
         GreetingOverlay greeting = new GreetingOverlay((androidx.activity.ComponentActivity) activity,
                 activity.findViewById(R.id.mobile_greet_overlay), activity.findViewById(R.id.mobile_blur_target), false, null);
@@ -83,7 +87,7 @@ final class BrowseTopBar {
 
         mTitle.setVisibility(subScreen ? View.VISIBLE : View.GONE);
         boolean youtubeMode = com.newtube.mobile.ui.common.YouTubeMode.isOn(context);
-        float start = dp(context, youtubeMode ? 0 : horizontalLogo ? 6 : subScreen ? 14 : 11);
+        float start = dp(context, youtubeMode || horizontalLogo ? 0 : subScreen ? 14 : 11);
         float end = dp(context, youtubeMode ? 16 : horizontalLogo ? 6 : subScreen ? 14 : 11);
         ((View) mLogo.getParent()).setPaddingRelative(Math.round(start), 0, Math.round(end), 0);
     }

@@ -3,6 +3,55 @@
     <!-- YmnTube branding: override SmartTube's app_name for the mobile flavor only -->
     <string name="app_name" translatable="false">YmnTube</string>
     <string name="mobile_brand_logo_description" translatable="false">YmnTube</string>
+    <string name="ymntv_title" translatable="false">YmnTV</string>
+    <string name="ymntv_mode_ymntube" translatable="false">Tube</string>
+    <string name="ymntv_mode_meetune" translatable="false">MeeTune</string>
+    <string name="ymntv_mode_tv" translatable="false">TV</string>
+    <string name="ymntv_switch_ymntube">Switch to YmnTube</string>
+    <string name="ymntv_switch_meetune">Switch to MeeTune</string>
+    <string name="ymntv_switch_label">YmnTV →</string>
+    <string name="ymntv_channels">Channels</string>
+    <string name="ymntv_categories">Categories</string>
+    <string name="ymntv_categories_count">%1$d categories</string>
+    <string name="ymntv_all_channels">All channels</string>
+    <string name="ymntv_channel_count">%1$d channels</string>
+    <string name="ymntv_category_count">%1$d channels</string>
+    <string name="ymntv_search_results">Search results</string>
+    <string name="ymntv_back_to_groups">Back to categories</string>
+    <string name="ymntv_drawer_all_groups">All groups</string>
+    <string name="ymntv_back_home">Back to channels</string>
+    <string name="ymntv_open_channels">Open channel list</string>
+    <string name="ymntv_previous_channel">Previous channel</string>
+    <string name="ymntv_next_channel">Next channel</string>
+    <string name="ymntv_search_channels">Search channels</string>
+    <string name="ymntv_no_search_results">No channels match your search.</string>
+    <string name="ymntv_no_channel">Choose a channel</string>
+    <string name="ymntv_group_all">All</string>
+    <string name="ymntv_close_channels">Close channel list</string>
+    <string name="ymntv_no_servers">No streams available</string>
+    <string name="ymntv_loading">Loading channels…</string>
+    <string name="ymntv_playlist_failed">Couldn’t load the channel list.</string>
+    <string name="ymntv_retry">Retry</string>
+    <string name="ymntv_retry_stream">Try this server again</string>
+    <string name="ymntv_stream_failed">This stream failed. Try another server.</string>
+    <string name="ymntv_stream_fallback">Stream failed; trying another server…</string>
+    <string name="ymntv_connecting">Connecting to %1$s…</string>
+    <string name="ymntv_live">Live · %1$s</string>
+    <string name="ymntv_server_count">Server %1$d of %2$d · %3$s</string>
+    <string name="ymntv_previous_server">Previous server</string>
+    <string name="ymntv_next_server">Next server</string>
+    <string name="ymntv_fullscreen">Enter fullscreen</string>
+    <string name="ymntv_exit_fullscreen">Exit fullscreen</string>
+    <string name="ymntv_player_settings">Player settings</string>
+    <string name="ymntv_aspect_ratio">Resize mode</string>
+    <string name="ymntv_aspect_stretch">Stretch</string>
+    <string name="ymntv_aspect_crop">Crop</string>
+    <string name="ymntv_aspect_fit">Fit screen</string>
+    <string name="ymntv_related_channels">More in this group</string>
+    <string name="ymntv_brightness_level">Brightness: %1$d%%</string>
+    <string name="ymntv_volume_level">Volume: %1$d%%</string>
+    <string name="ymntv_previous_short" translatable="false">Prev</string>
+    <string name="ymntv_next_short" translatable="false">Next</string>
     <string name="mobile_splash_version" translatable="false">Version %1$s</string>
     <string name="mobile_splash_credit" translatable="false">Made By Ymn Studio</string>
     <string name="mobile_player_back">Back</string>
@@ -185,19 +234,6 @@
     <string name="mobile_card_style_rim_desc">The accent along the top edge only</string>
     <string name="mobile_card_style_dual">Dual light</string>
     <string name="mobile_card_style_dual_desc">An accent glow below and a white highlight above</string>
-    <string name="mobile_settings_launch_animation">Launch animation</string>
-    <string name="mobile_launch_glass_tile">Glass tile</string>
-    <string name="mobile_launch_glass_tile_desc">A glass tile with the play inside and a light sheen</string>
-    <string name="mobile_launch_glass_shadow">Glass shadow</string>
-    <string name="mobile_launch_glass_shadow_desc">The play with a glass copy sliding out behind it</string>
-    <string name="mobile_launch_trace">Trace</string>
-    <string name="mobile_launch_trace_desc">A thin outline draws the play, then it fills in</string>
-    <string name="mobile_launch_pill">Pill</string>
-    <string name="mobile_launch_pill_desc">A glass bead stretches into a pill around the play</string>
-    <string name="mobile_launch_ripple">Ripple</string>
-    <string name="mobile_launch_ripple_desc">The play pops and a glass ring ripples out</string>
-    <string name="mobile_launch_off">Off</string>
-    <string name="mobile_launch_off_desc">Opens straight to Home</string>
     <string name="mobile_hype_title">Hype this video</string>
     <string name="mobile_hype_points">Hype points</string>
     <string name="mobile_comments_title">Comments</string>
